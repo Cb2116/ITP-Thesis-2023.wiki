@@ -1,1 +1,3 @@
-Welcome to the ITP-Thesis-2023 wiki!
+# ITP Thesis 2023
+
+## [Post #2](https://github.com/Cb2116/ITP-Thesis-2023/wiki/Post-%232)

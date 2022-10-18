@@ -1,7 +1,3 @@
-<p align="center">
- <img src="https://github.com/Cb2116/ITP-Thesis-2023/blob/main/pics/v2_0a1909823b0e4e25af18fb86cdc9b12e_img_000.gif">
-</p>
-
 # Assignment: Journal Post #2 
 
 ## 1. Start your research: Look at your concept map from class. What are your areas of interest? For each of them: what terms are used, who are the people working in this field, where do you find their work, and what looks interesting?
@@ -42,3 +38,9 @@ Tom of Finland https://www.tomoffinland.org/
 单条小红书笔记获赞10万，虚拟数字人会成为新的种草达人吗？https://www.cbndata.com/information/183816
 
 MetaHuman Creator https://www.unrealengine.com/zh-CN/metahuman
+
+## 3. The key idea: Ai Avatar. The emotion: The ambiguity of virtuality and reality.
+
+<p align="center">
+ <img src="https://github.com/Cb2116/ITP-Thesis-2023/blob/main/pics/v2_0a1909823b0e4e25af18fb86cdc9b12e_img_000.gif">
+</p>

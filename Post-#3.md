@@ -8,3 +8,4 @@ I met with Tinery and Kevin Peter to chat about my Thesis idea. Got some good ad
 
 ## Describe your research area visually / creatively, starting to narrow down to a specific area. You can do mood boards, a concept map, drawings, pictures together, something else.
 
+![](https://github.com/Cb2116/ITP-Thesis-2023/blob/main/pics/Post%20%233.JPG)

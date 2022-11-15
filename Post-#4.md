@@ -2,6 +2,12 @@
 
 ## 1. Visualize or prototype three possible forms for your project more closely.
 
+ins: [fernando_09157](https://www.instagram.com/fernando_09157/)
+
+onlyfans: [fernando_09157](https://onlyfans.com/fernando_09157)
+
+twitter: [fernando_09157](https://twitter.com/fernando_09157)
+
 ## 2. For each possible form, answer the following:
 
 ### a) What questions does this version of my project investigate? Write down at least three.

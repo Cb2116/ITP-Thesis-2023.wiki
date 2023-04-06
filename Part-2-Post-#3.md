@@ -20,3 +20,7 @@ And Tong suggested that I could create another account and share my process of m
 I think, maybe through my BTS account, I can better show that with Fernando's company, I am gradually becoming more and more brave to be myself.
 
 # Cezar Mocan
+
+我应该在互联网上展现他的更多面。
+
+I should show more dimensions of him on the internet.
